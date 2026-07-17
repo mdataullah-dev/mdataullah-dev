@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there !
 
-<!--
-**mdataullah-dev/mdataullah-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://www.linkedin.com/in/mdataullah-dev">
+  <img align="left" alt="Md Ataullah | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg"/>
+</a>
 
-Here are some ideas to get you started:
+<br />
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineer who builds scalable backend systems and AI-powered applications.
+
+I love building scalable software systems. Meanwhile, I also explore modern AI technologies as they come out to keep myself updated in this fast-moving world
+
+Technologies:
+- Python, FastAPI, Flask, PostgreSQL, Firebase, GCP, Git
+- JavaScript, Node.js, React, Selenium
+
+Also interested in:
+- Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, Software Architecture, MLOPs
+
+Let's connect on **[LinkedIn](https://www.linkedin.com/in/mdataullah-dev)**.
+
+Keep Building 🚀
